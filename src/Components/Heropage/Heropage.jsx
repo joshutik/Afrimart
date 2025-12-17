@@ -30,7 +30,11 @@ const Heropage = () => {
                 <div className="row py-5">
                     <div className="col-lg-7 col-md-6 col-sm-12">
                         <div className="hero-text">
-                            <span className="rounded-pill px-3 py-2 fs-3 mb-4 p avialability">
+                            <span className=" rounded-pill 
+  px-2 px-md-3 
+  py-1 py-md-2 
+  fs-6 fs-md-4 fs-lg-3 
+  mb-3 mb-md-4  p avialability">
                                 <RxDotFilled className="success " /> Fresh market item available now
                             </span>
                             <h1 className='fw-bold display-3 display-md-5 display-lg-2 my-4'>Your Local Market <span className="hero-header2">Done Reach House!</span></h1>
@@ -122,24 +126,24 @@ const Heropage = () => {
                                         <div>
                                             <TbStarFilled className="text-warning fs-4" />
                                         </div>
-                                        <p className="bg-light w-100 py-3  rounded-3">
+                                        <p className="bg-light w-100 py-3 rounded-3">
 
                                             “This tomato soft well
                                             well! Na so so fresh
                                             things dem dey bring”
                                             “{comments[0]}”
                                         </p>
-                                        
+
                                     </div>
                                 </div>
                                 <div className="text-center position-relative d-block d-lg-none">
                                     {/* for small screen   */}
                                     <img src={beaverage} alt="" className="img-fluid rounded-5" />
                                     <div className="position-absolute top-50 start-50 translate-middle ">
-                                        <div>
-                                            <TbStarFilled className="text-warning fs-4" />
+                                        <div className="d-flex justify-content-center mb-2">
+                                          <i class="bi bi-star-fill"></i>
                                         </div>
-                                        <p className="bg-light w-100 py-3  rounded-3">
+                                        <p className="bg-light w-100 py-3 px-3  rounded-3">
 
                                             “This tomato soft well
                                             well! Na so so fresh

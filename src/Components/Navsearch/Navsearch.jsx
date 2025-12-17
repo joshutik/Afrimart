@@ -171,18 +171,18 @@ const Navsearch = () => {
 
     return (
         <div>
-            <nav class="navbar navbar-expand-lg bg-body-tertiary">
-                <div class="container">
-                    <a class="navbar-brand" href="#">
+            <nav className="navbar navbar-expand-lg bg-body-tertiary">
+                <div className="container">
+                    <a className="navbar-brand" href="#">
                         <h4 className="logo-1">My-Afrimart</h4>
                         <p className="text-muted">
                             Market Don reach House
                         </p>
                     </a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
+                    <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span className="navbar-toggler-icon"></span>
                     </button>
-                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <div className="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
                             <div className="search-wrapper mx-auto">
                                 <BsSearch className="search-icon" />
@@ -211,22 +211,22 @@ const Navsearch = () => {
                         <div>
                             <div className="d-flex justify-content-lg-end justify-content-center align-items-center gap-3 flex-wrap ">
 
-                                    <div className="me-3">
-                                        <button className="position-relative border-0" background="none">
-                                            <BsCart size={24} />
-                                            <span class="position-absolute top-0 start-100 translate-middle badge notice-badge rounded-pill  ">
-                                                3
-                                                <span class="visually-hidden">unread messages</span>
-                                            </span>
-                                        </button>
-                                    </div>
-                                    <div>
-                                        <button className="btn btn-outline-success rounded-pill py-2 px-3 fw-bold sign-upbtn d-flex  align-items-center gap-1">
-                                            <MdOutlinePersonOutline className="fs-4" />
-                                            <span className=" d-sm-inline">Sign up</span>
-                                        </button>
-                                    </div>
+                                <div className="me-3">
+                                    <button className="position-relative border-0" background="none">
+                                        <BsCart size={24} />
+                                        <span className="position-absolute top-0 start-100 translate-middle badge notice-badge rounded-pill  ">
+                                            3
+                                            <span className="visually-hidden">unread messages</span>
+                                        </span>
+                                    </button>
                                 </div>
+                                <div>
+                                    <button className="btn btn-outline-success rounded-pill py-2 px-3 fw-bold sign-upbtn d-flex  align-items-center gap-1">
+                                        <MdOutlinePersonOutline className="fs-4" />
+                                        <span className=" d-sm-inline">Sign up</span>
+                                    </button>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
